@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+    padding: 20px 100px;
+}
+nav {
+    background-color: #246835;
+    padding: 5px;
+    box-shadow: 8px 3px 8px rgba(0, 0, 0, 0.3);
+}
+ul {
+    list-style-type: none;
+    display: flex;
+}
+a
+ {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+    padding: 14px 28px;
+    display: block;
+}
+
+a:hover {
+    background-color: #218b2bc0;
+    transform: scale(1.05);
+}
